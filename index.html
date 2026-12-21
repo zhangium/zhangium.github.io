@@ -1,93 +1,119 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7f3">
-  <meta name="description" content="Annie Zhang — personal website">
-  <title>Annie Zhang — Personal website</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Annie Zhang, home">AZ<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#resume">Resume</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#faf9f5">
+    <meta name="description" content="Annie Zhang — software engineer working on backend systems and useful product experiences.">
+    <title>Annie Zhang — Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="site">
+      <a class="skip-link" href="#main">Skip to content</a>
+      <header class="site-header" id="top">
+        <a class="site-name" href="#top" aria-current="page">Annie Zhang</a>
+        <nav aria-label="On this site">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#resume">Résumé</a>
+          <a href="#elsewhere">Elsewhere</a>
+        </nav>
+      </header>
 
-  <main id="home">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <p class="eyebrow">SOFTWARE ENGINEER · SAN FRANCISCO BAY AREA</p>
-        <h1>Hi, I’m Annie</h1>
-        <p class="intro">I build reliable backend systems and useful product experiences.</p>
-        <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="hero-art" role="img" aria-label="Abstract shapes in warm colors">
-        <span class="shape shape-one"></span><span class="shape shape-two"></span><span class="shape shape-three"></span>
-        <span class="art-note">made to<br>matter<span>.</span></span>
-      </div>
-    </section>
+      <main id="main" tabindex="-1">
+        <section class="intro" id="about" aria-labelledby="intro-title">
+          <h1 id="intro-title">Hi, I’m Annie.</h1>
+          <p>I’m a software engineer in the San Francisco Bay Area. I build backend systems and product experiences, with a focus on making complex services dependable and straightforward to use.</p>
+        </section>
 
-    <section class="section wrap" id="about">
-      <p class="section-label"><span>01</span> ABOUT</p>
-      <div class="section-body">
-        <h2>Systems that<br>make life easier.</h2>
-        <div class="prose">
-          <p>My work spans high-scale backend services, payments, notifications, and cloud tools. I enjoy simplifying complex workflows and making products more reliable for the people who use them.</p>
-        </div>
-      </div>
-    </section>
+        <section class="index-section" id="work" aria-labelledby="work-title">
+          <h2 id="work-title">Selected work</h2>
+          <ul class="entries work-entries">
+            <li>
+              <div class="entry-line">
+                <h3>Notification relevance <span class="secondary">· DoorDash, Growth Team</span></h3>
+              </div>
+              <p class="secondary">Built backend services for orchestrated placements across consumer surfaces, then designed a personalized notification diversity ranker and last-mile retries to improve freshness and recover missed sends.</p>
+              <p class="project-impact">$1.2M annualized GOV + 40K MAU · $840K GOV from retries</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Cart services and migration <span class="secondary">· DoorDash, Order Platform Team</span></h3>
+              </div>
+              <p class="secondary">Managed and improved backend services supporting more than one million daily orders, and led a cart-service migration from scratch.</p>
+              <p class="project-impact">50%+ lower mean P999 API latency</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>HSA/FSA payments <span class="secondary">· DoorDash, Order Platform Team</span></h3>
+              </div>
+              <p class="secondary">Modified order-state machine functionality to support HSA/FSA payments at checkout, working with product, legal, design, and partner teams. <a class="project-link" href="https://about.doordash.com/en-us/news/doordash-launches-hsa-fsa-payments" target="_blank" rel="noreferrer">HSA/FSA payments announcement ↗</a></p>
+              <p class="project-impact">$15.7M incremental drugstore order value</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Multi-Cart <span class="secondary">· DoorDash, Order Platform Team</span></h3>
+              </div>
+              <p class="secondary">Led the Multi-Cart experience by addressing cart-backend technical limitations and helping launch a new way to shop across stores. <a class="project-link" href="https://about.doordash.com/en-us/news/introducing-doordashs-biggest-app-updates-in-a-decade" target="_blank" rel="noreferrer">Multi-Cart and app updates ↗</a></p>
+              <p class="project-impact">$8.3M estimated annual order value</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Accessible web components <span class="secondary">· Desire2Learn, Software Engineer Intern</span></h3>
+              </div>
+              <p class="secondary">Built custom, responsive, reusable components and an accessible front-end prototype for a deferred save/publish workflow.</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Payments cloud and checkout <span class="secondary">· Splunk, Product Manager Intern</span></h3>
+              </div>
+              <p class="secondary">Helped define and deliver self-service payments cloud and checkout UX to more than 200 monthly active users; used research to inform design proposals.</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Azure cost visibility <span class="secondary">· Microsoft, Software Engineer</span></h3>
+              </div>
+              <p class="secondary">Built a cluster-usage dashboard with C#, Azure WebJobs, and Power BI to surface waste across Azure infrastructure.</p>
+              <p class="project-impact">$400K projected annual savings</p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Peek Header / Code File <span class="secondary">· Microsoft, Software Engineer Intern</span></h3>
+              </div>
+              <p class="secondary">Added productivity features to Visual Studio, including Peek Header / Code File and QuickInfo tooltip improvements. <a class="project-link" href="https://devblogs.microsoft.com/cppblog/c-productivity-improvements-in-visual-studio-2019-preview-2/#PeekHeaderCode" target="_blank" rel="noreferrer">Visual Studio C++ productivity post ↗</a></p>
+            </li>
+            <li>
+              <div class="entry-line">
+                <h3>Product catalog data tools <span class="secondary">· Flipp, Software Engineer Intern</span></h3>
+              </div>
+              <p class="secondary">Built web scrapers for a catalog of more than one million products and implemented Rails-backed services on MySQL.</p>
+            </li>
+          </ul>
+        </section>
 
-    <section class="section wrap" id="work">
-      <p class="section-label"><span>02</span> SELECTED WORK</p>
-      <div class="section-body work-body">
-        <div class="work-heading"><h2>Selected<br>projects<span>.</span></h2></div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-art art-peach"><span class="art-index">01</span><span class="abstract-circle"></span><span class="abstract-square"></span></div>
-            <p class="project-meta">DOORDASH · GROWTH · 2021–2026</p>
-            <h3>Smarter notifications</h3>
-            <p class="project-desc">A personalized diversity ranker improved content freshness, contributing $1.2M in annualized GOV and 40K MAU gains. Alternate-candidate retries added $840K GOV.</p>
-          </article>
-          <article class="project-card">
-            <div class="project-art art-lilac"><span class="art-index">02</span><span class="orbit"></span><span class="orbit-dot"></span></div>
-            <p class="project-meta">DOORDASH · ORDER PLATFORM · 2021–2026</p>
-            <h3>Cart and order systems</h3>
-            <p class="project-desc">Built and migrated cart services for a platform processing 1M+ daily orders. The migration cut P999 API latency by over 50%; Multi-Cart was estimated to add $8.3M in annual order value.</p>
-          </article>
-          <article class="project-card">
-            <div class="project-art art-green"><span class="art-index">03</span><span class="sparkle">✳</span><span class="sparkle small">✳</span></div>
-            <p class="project-meta">MICROSOFT · 2019</p>
-            <h3>Azure cost visibility</h3>
-            <p class="project-desc">Built a daily-refresh cluster usage dashboard with C#, Azure WebJobs, and Power BI to identify waste, with projected savings of $400K per year.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+        <section class="index-section" id="resume" aria-labelledby="resume-title">
+          <h2 id="resume-title">Résumé</h2>
+          <ul class="entries linked-entries">
+            <li>
+              <a href="resume.pdf"><span>Full résumé</span><span class="secondary">Experience and education, in one place.</span><span class="link-arrow" aria-hidden="true">↗</span></a>
+            </li>
+          </ul>
+        </section>
 
-    <section class="section wrap" id="resume">
-      <p class="section-label"><span>03</span> RESUME</p>
-      <div class="resume-card">
-        <div><h2>Want the full story?</h2><p>Your experience and education, in one place.</p></div>
-        <a class="button button-dark" href="resume.pdf">View resume <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-  </main>
+        <section class="index-section" id="elsewhere" aria-labelledby="elsewhere-title">
+          <h2 id="elsewhere-title">Elsewhere</h2>
+          <ul class="elsewhere-links">
+            <li><a href="https://www.linkedin.com/in/zhang-annie/" target="_blank" rel="noreferrer"><span>LinkedIn</span>, <span class="secondary">linkedin.com/in/zhang-annie</span><span class="link-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/zhangium" target="_blank" rel="noreferrer"><span>GitHub</span>, <span class="secondary">github.com/zhangium</span><span class="link-arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
+      </main>
 
-  <footer class="footer wrap">
-    <a class="wordmark" href="#home">AZ<span>.</span></a>
-    <p>Thanks for stopping by.</p>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/zhang-annie/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-      <a href="https://github.com/zhangium" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <footer class="site-footer">
+        <span>Annie Zhang</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
     </div>
-  </footer>
-</body>
+  </body>
 </html>
